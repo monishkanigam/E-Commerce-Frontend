@@ -46,6 +46,7 @@ const LoginPage = () => {
         const data = await response.json();
         console.log("data:", data);
         localStorage.setItem("token", data.token);
+        
         navigate("/home");
       }else{
           toast.error(data.error||"something went wrong! plz try again")

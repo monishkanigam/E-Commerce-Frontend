@@ -5,6 +5,7 @@ import HomePage from './Pages/HomePage'
 import RegisterPage from './Pages/RegisterPage'
 import LoginPage from './Pages/LoginPage'
 import Footer from './Components/Footer'
+import ProductPage from "./Pages/ProductPage";
 function App() {
   
 
@@ -18,6 +19,7 @@ function App() {
         <Routes>
           {/* Default route → Register */}
           <Route path="/" element={<Navigate to="/register" />} />
+          <Route path="/product" element={<ProductPage />} />
           <Route path="/register" element={<RegisterPage />} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/home" element={<HomePage />} />
